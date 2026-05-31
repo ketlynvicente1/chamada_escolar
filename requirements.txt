@@ -1,0 +1,1 @@
+# Dependências: usa apenas a stdlib (tkinter, sqlite3)
